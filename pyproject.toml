@@ -1,0 +1,10 @@
+[project]
+name = "a2a-workflow"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-adk>=1.32.0",
+    "a2a-sdk[http-server,sql]<1.0.0"
+]
