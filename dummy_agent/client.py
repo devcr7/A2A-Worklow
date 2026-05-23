@@ -1,5 +1,4 @@
 import uuid
-from logging import root
 
 import httpx
 import asyncio
@@ -7,7 +6,7 @@ from a2a.client import A2ACardResolver, ClientFactory, ClientConfig
 from a2a.types import TransportProtocol, Message, Role, TextPart, Part
 
 BASE_URL="http://localhost:8000"
-PUBLIC_AGENT_CARD_PATH="/.well-known/agent.json"
+PUBLIC_AGENT_CARD_PATH="/.well-known/elon_agent.json"
 
 async def main():
     async with httpx.AsyncClient() as httpx_client:

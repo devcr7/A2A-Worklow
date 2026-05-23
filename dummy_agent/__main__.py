@@ -21,7 +21,7 @@ def main():
     # accessible via  http://localhost:8000/.well-known/agent.json
     agent_card = AgentCard(
         name="GreetingAgent",
-        description="Simple greeting agent",
+        description="Simple greeting elon_agent",
         url="http://localhost:8000",
         default_input_modes=["text"],
         default_output_modes=["text"],
